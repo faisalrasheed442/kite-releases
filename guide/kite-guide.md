@@ -3,7 +3,7 @@ title: Kite user guide
 description: How to use Kite, the free remote-desktop app for Windows from zylio. Let someone see and control your PC, help someone on theirs, move files between two PCs, and reach your own PCs with a password.
 ---
 
-This guide is for Kite 0.1.1. Every section says what Kite does today. Where something has not been tried yet, the section says so.
+This guide is for Kite 0.1.2. Every section says what Kite does today. Where something has not been tried yet, the section says so.
 
 The people, PCs and Kite IDs in the pictures are made up. Some pictures were made with an earlier
 build, so a line of text in them can differ from what you see.
@@ -995,7 +995,7 @@ See [32. Network and relay](#32-network-and-relay).
 | Setting | What it does |
 |---|---|
 | **Check for updates every day** | On to begin with. On: Kite looks for a newer version once a day. Nothing pops up: when there is one, an **Update ready** key shows at the top of the window. |
-| **Kite 0.1.1** | The version you have. |
+| **Kite 0.1.2** | The version you have. |
 | **Check for updates now** | **Check now** looks straight away. If there is a newer Kite, you see what is new before anything is downloaded; if not, Kite says you have the newest. |
 
 See [35. Updates](#35-updates).
@@ -1009,6 +1009,11 @@ This section shows Kite's version and who makes it.
 - **User guide**: **Open** shows this guide on zylio.net in your browser.
 - **Support zylio**: **Open** shows a page in your browser where you can support zylio. Kite is
   free for everyone, businesses included.
+- **Logs**: **Open folder** opens the folder with Kite's logs, `%APPDATA%\Kite\logs`. `engine.log`
+  says which graphics chip and video encoder Kite used and what didn't work, which explains a
+  black screen. With the Kite service, its log is copied in as `engine (service).log`. Logs never
+  hold your screen, keys, chat or file names, and Kite never sends them anywhere: if you want
+  help, you choose whether to send one.
 
 # Part 7. Help
 
@@ -1265,6 +1270,8 @@ in `%PROGRAMDATA%\Kite`, a folder only administrators can open.
 - This guide is on zylio.net. In Kite, open **Settings**, then **About**, and press **Open**
   beside **User guide**.
 - For anything this guide does not answer, go to zylio.net.
+- If the picture stays black, send the logs from **Settings**, **About**, **Logs** on the PC that
+  is shown: they say which graphics chip and encoder were tried.
 - When you ask for help, it is useful to say what Kite said, word for word, and which version you
   have. The version is under **Settings**, **About**.
 - **Export as text** on the **Sessions** page saves the log of your sessions as a text file. It
