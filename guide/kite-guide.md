@@ -3,7 +3,7 @@ title: Kite user guide
 description: How to use Kite, the free remote-desktop app for Windows from zylio. Let someone see and control your PC, help someone on theirs, move files between two PCs, and reach your own PCs with a password.
 ---
 
-This guide is for Kite 0.1.4. Every section says what Kite does today. Where something has not been tried yet, the section says so.
+This guide is for Kite 0.1.5. Every section says what Kite does today. Where something has not been tried yet, the section says so.
 
 The people, PCs and Kite IDs in the pictures are made up. Some pictures were made with an earlier
 build, so a line of text in them can differ from what you see.
@@ -995,7 +995,7 @@ See [32. Network and relay](#32-network-and-relay).
 | Setting | What it does |
 |---|---|
 | **Check for updates every day** | On to begin with. On: Kite looks for a newer version once a day. Nothing pops up: when there is one, an **Update ready** key shows at the top of the window. |
-| **Kite 0.1.4** | The version you have. |
+| **Kite 0.1.5** | The version you have. |
 | **Check for updates now** | **Check now** looks straight away. If there is a newer Kite, you see what is new before anything is downloaded; if not, Kite says you have the newest. |
 
 See [35. Updates](#35-updates).
