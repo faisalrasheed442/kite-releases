@@ -3,8 +3,7 @@ title: Kite user guide
 description: How to use Kite, the free remote-desktop app for Windows from zylio. Let someone see and control your PC, help someone on theirs, move files between two PCs, and reach your own PCs with a password.
 ---
 
-This guide is for Kite 0.1.0. That version is still being built and has not been released. Every
-section says what Kite does today. Where something has not been tried yet, the section says so.
+This guide is for Kite 0.1.1. Every section says what Kite does today. Where something has not been tried yet, the section says so.
 
 The people, PCs and Kite IDs in the pictures are made up. Some pictures were made with an earlier
 build, so a line of text in them can differ from what you see.
@@ -968,6 +967,7 @@ minutes. See [3. Your Kite ID and code](#3-your-kite-id-and-code).
 | **Save received files in** | The folder offered on the accept card when someone sends you files without a session. Type the whole path, like `D:\Downloads\Kite`. Empty means the Kite folder inside Downloads. |
 | **Ask where to save every time** | Off to begin with. On: when someone sends you files, Kite asks for the folder before it accepts them. See [16. Send files without the screen](#16-send-files-without-the-screen). |
 | **Keep unfinished transfers for** | 1, 7 or 30 days. Unfinished copies older than that are removed, so they can no longer carry on. See [17. Resume](#17-resume). |
+| **Relay speed cap** | 1, 2, 4 or 8 MB/s, 4 to begin with. When a session goes through the relay, files this PC sends move no faster than this. Direct connections are never held back. See [32. Network and relay](#32-network-and-relay). |
 
 ## 28. Settings: Network
 
@@ -995,7 +995,8 @@ See [32. Network and relay](#32-network-and-relay).
 | Setting | What it does |
 |---|---|
 | **Check for updates every day** | On to begin with. On: Kite looks for a newer version once a day. Nothing pops up: when there is one, an **Update ready** key shows at the top of the window. |
-| **Kite 0.1.0** | The version you have. |
+| **Kite 0.1.1** | The version you have. |
+| **Check for updates now** | **Check now** looks straight away. If there is a newer Kite, you see what is new before anything is downloaded; if not, Kite says you have the newest. |
 
 See [35. Updates](#35-updates).
 
@@ -1029,6 +1030,16 @@ You see how you are connected:
 The relay can be switched off under **Settings**, **Network**. Then a connection that can't be made
 directly fails.
 
+Through the relay, the files this PC sends move at up to 4 MB/s. You can change that under
+**Settings**, **Files**, **Relay speed cap**. The picture, the mouse and the keys are not slowed
+by it, and direct connections are never held back.
+
+zylio's server gives each PC a share of the relay every day, and the relay as a whole a budget
+every month, so that it stays free. When a share or the budget is used up, the server gives no
+relay for a while and Kite says **Only direct connections are possible right now** at the bottom
+left of the window. PCs that can reach each other directly still connect. Kite asks the server
+again every 10 minutes, and the line goes back to normal once the relay is available again.
+
 So far the relay has been tried on one PC, with a test relay, over UDP, TLS and TCP. It has not
 been tried yet with two PCs on real networks.
 
@@ -1040,6 +1051,8 @@ window gives the result.
 | Starting up | Kite is not ready yet. |
 | Direct connections work on this network | Direct connections should work from here. |
 | This network may block direct connections. Connecting to some PCs can fail on it. | A direct connection will probably not work from this network. Kite uses the relay if it is on. |
+| Only direct connections are possible right now | zylio's relay isn't available at the moment. PCs that can reach each other directly still connect. |
+| Only direct connections are possible right now, and this network may block them. Connecting to some PCs can fail. | Both: no relay for now, and this network may block direct connections. Try again later, or use another network. |
 | Can't reach the zylio server, so other PCs can't find this one. Check the internet connection. | Kite can't reach the server that introduces two PCs. No PC can connect to or from this one until it is back. |
 | Kite's engine is missing. Install Kite again. | A part of Kite is missing from its folder. |
 
@@ -1070,6 +1083,7 @@ What you can try when connecting doesn't work:
 | The two PCs have different versions of Kite. Update Kite on both to connect. | Use the same version of Kite on both PCs. See [35. Updates](#35-updates). |
 | The connection could not be verified, so Kite closed it. Nothing was seen or touched. Try again. | Connect again. |
 | The connection dropped before it was ready. Try again. | Connect again. If it keeps happening, see [32. Network and relay](#32-network-and-relay). |
+| Only direct connections are possible right now, and … can't be reached directly from this network. Try again later, or from another network. | The two PCs needed the relay, and zylio's relay isn't available at the moment. See [32. Network and relay](#32-network-and-relay). |
 | Connecting to … didn't work. Try again. | The two PCs could not connect, directly or through the relay, or something else failed. See [32. Network and relay](#32-network-and-relay). |
 
 **Other messages in the main window**
