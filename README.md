@@ -15,12 +15,6 @@
 
 </div>
 
-<!-- status -->
-> [!NOTE]
-> **Kite isn't released yet.** The first version's installer will appear on the
-> **[Releases](../../releases)** page and on [zylio.net](https://zylio.net/software/kite). Everything
-> below describes that version as it is built today.
-<!-- /status -->
 
 ---
 
