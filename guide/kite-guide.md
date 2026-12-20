@@ -3,7 +3,7 @@ title: Kite user guide
 description: How to use Kite, the free remote-desktop app for Windows from zylio. Let someone see and control your PC, help someone on theirs, move files between two PCs, and reach your own PCs with a password.
 ---
 
-This guide is for Kite 0.1.5. Every section says what Kite does today. Where something has not been tried yet, the section says so.
+This guide is for Kite 0.1.6. Every section says what Kite does today. Where something has not been tried yet, the section says so.
 
 The people, PCs and Kite IDs in the pictures are made up. Some pictures were made with an earlier
 build, so a line of text in them can differ from what you see.
@@ -276,7 +276,8 @@ another key, the card says so in red. It may not be the PC you know. If Kite was
 there and you are not sure, press **Decline** and ask them.
 
 > Tip: The other person can't press Allow for you. Mouse and keyboard from the other PC never
-> reach Kite's own windows.
+> reach Kite's own windows. While someone controls this PC, Kite's window is minimised so it isn't
+> in their way, and it comes back when the session ends.
 
 ## 6. The access levels
 
@@ -995,7 +996,7 @@ See [32. Network and relay](#32-network-and-relay).
 | Setting | What it does |
 |---|---|
 | **Check for updates every day** | On to begin with. On: Kite looks for a newer version once a day. Nothing pops up: when there is one, an **Update ready** key shows at the top of the window. |
-| **Kite 0.1.5** | The version you have. |
+| **Kite 0.1.6** | The version you have. |
 | **Check for updates now** | **Check now** looks straight away. If there is a newer Kite, you see what is new before anything is downloaded; if not, Kite says you have the newest. |
 
 See [35. Updates](#35-updates).
@@ -1109,6 +1110,10 @@ What you can try when connecting doesn't work:
   there to answer it.
 - **Your mouse and keyboard do nothing.** Look at the line under the toolbar. Either you have View
   only, or the other person paused your input.
+- **A click does nothing on one window.** The line under the toolbar says why. Clicks on Kite's
+  own window on the other PC stay there for the person at that PC. A window that runs as
+  administrator (Task Manager, an installer) can be clicked only when the Kite service is
+  installed on that PC.
 - **“The connection dropped. Reconnecting by itself…”** Wait up to a minute. If it doesn't come
   back, the session ends and you can connect again with a new code.
 - **A red line says the PC shows a different key.** See [11. The toolbar](#11-the-toolbar).
