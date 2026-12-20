@@ -3,7 +3,7 @@ title: Kite user guide
 description: How to use Kite, the free remote-desktop app for Windows from zylio. Let someone see and control your PC, help someone on theirs, move files between two PCs, and reach your own PCs with a password.
 ---
 
-This guide is for Kite 0.1.6. Every section says what Kite does today. Where something has not been tried yet, the section says so.
+This guide is for Kite 0.1.7. Every section says what Kite does today. Where something has not been tried yet, the section says so.
 
 The people, PCs and Kite IDs in the pictures are made up. Some pictures were made with an earlier
 build, so a line of text in them can differ from what you see.
@@ -458,8 +458,11 @@ From left to right:
 - **Files**: opens the files window. It needs Control + files or Full access. See
   [15. Copy files in a session](#15-copy-files-in-a-session).
 - The **clipboard** key: while it is on and you have control, text that either of you copies is
-  shared between the two PCs. Click it to stop sharing. Only text is shared, up to 1 MB, not
-  pictures or files.
+  shared between the two PCs, up to 1 MB. With Control + files or Full access, files and folders
+  copied in Explorer can be pasted on the other PC too: copy them on one PC, then paste in a
+  folder on the other. They cross only when pasted, and Windows shows its usual copy progress.
+  Up to 10,000 files and folders at once; for more, use **Files**. Pictures are not shared.
+  Click the key to stop sharing.
 - **Chat**. See [14. Chat](#14-chat).
 - **Full screen** (F11): the toolbar hides after a moment. Move the pointer to the top edge of the
   screen to bring it back, and press the key again to leave full screen.
@@ -995,8 +998,8 @@ See [32. Network and relay](#32-network-and-relay).
 
 | Setting | What it does |
 |---|---|
-| **Check for updates every day** | On to begin with. On: Kite looks for a newer version once a day. Nothing pops up: when there is one, an **Update ready** key shows at the top of the window. |
-| **Kite 0.1.6** | The version you have. |
+| **Check for updates** | On to begin with. On: Kite looks for a newer version when it starts and every few hours. Nothing pops up: when there is one, an **Update ready** key shows at the top of the window. |
+| **Kite 0.1.7** | The version you have. |
 | **Check for updates now** | **Check now** looks straight away. If there is a newer Kite, you see what is new before anything is downloaded; if not, Kite says you have the newest. |
 
 See [35. Updates](#35-updates).
@@ -1117,8 +1120,9 @@ What you can try when connecting doesn't work:
 - **“The connection dropped. Reconnecting by itself…”** Wait up to a minute. If it doesn't come
   back, the session ends and you can connect again with a new code.
 - **A red line says the PC shows a different key.** See [11. The toolbar](#11-the-toolbar).
-- **Copy and paste between the PCs does nothing.** It needs Control or higher, and the clipboard
-  key on the toolbar has to be on. Only text is shared.
+- **Copy and paste between the PCs does nothing.** Text needs Control or higher, files need
+  Control + files or Full access, and the clipboard key on the toolbar has to be on. Nothing is
+  shared while the session is paused.
 - **The Files key is greyed out.** You need Control + files or Full access. Press **Ask for more**.
 
 **With files**
@@ -1202,12 +1206,13 @@ line, Enter does it, Esc closes the palette. It only lists what can be done righ
 
 ## 35. Updates
 
-Kite looks for a newer version once a day, a little after it starts, unless you switched off
-**Check for updates every day** in [30. Settings: Updates](#30-settings-updates). The only thing
+Kite looks for a newer version a little after it starts and every four hours after that, unless
+you switched off **Check for updates** in [30. Settings: Updates](#30-settings-updates). The only thing
 Kite sends when it looks is the request itself.
 
 Nothing pops up. When a newer version is there, an **Update ready** key shows at the top of the
-window. Press it to see what is new, then:
+window. Press it to see what is new. If you missed a few versions, it shows what each of them
+brought, newest first. Then:
 
 - **Download and install**: Kite downloads the new version and checks that zylio signed it. If the
   check fails, Kite deletes the download and installs nothing. If it passes, Kite closes, the new
